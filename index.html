@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heart of the Glade System</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Courier New", monospace;
+  color: #bfffea;
+  background: radial-gradient(circle at top, #071018 0%, #020409 60%, #000000 100%);
+  overflow-x: hidden;
+}
+
+.glow-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 20%, rgba(0,255,200,0.08), transparent 40%),
+              radial-gradient(circle at 80% 60%, rgba(0,140,255,0.06), transparent 45%);
+  pointer-events: none;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.title {
+  text-align: center;
+  font-size: 26px;
+  letter-spacing: 4px;
+  color: #7fffe6;
+  text-shadow: 0 0 10px rgba(0,255,200,0.4);
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: rgba(180,255,240,0.7);
+  margin-bottom: 30px;
+}
+
+.box {
+  border: 1px solid rgba(0,255,200,0.35);
+  padding: 18px;
+  margin-bottom: 22px;
+  background: rgba(0,255,200,0.03);
+  box-shadow: 0 0 15px rgba(0,255,200,0.05);
+  backdrop-filter: blur(2px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(0,255,200,0.15);
+}
+
+h1, h2 {
+  margin: 0 0 10px 0;
+  color: #9fffee;
+}
+
+.line {
+  border-bottom: 1px solid rgba(0,255,200,0.3);
+  margin: 10px 0;
+}
+
+.warning {
+  color: #ff4d4d;
+}
+
+.redacted {
+  background: #00ffc3;
+  color: #001a16;
+  display: inline-block;
+  padding: 2px 6px;
+  letter-spacing: 2px;
+}
+
+.compat {
+  color: #aefcff;
+  cursor: pointer;
+}
+
+.details {
+  display: none;
+  margin-top: 10px;
+  padding-left: 10px;
+  border-left: 1px solid rgba(0,255,200,0.3);
+}
+
+.button {
+  display: block;
+  width: fit-content;
+  margin: 30px auto;
+  padding: 12px 18px;
+  border: 1px solid #00ffc3;
+  text-decoration: none;
+  color: #00ffc3;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background: #00ffc3;
+  color: #000;
+}
+</style>
+</head>
+
+<body>
+<div class="glow-bg"></div>
+
+<div class="container">
+
+<div class="title">HEART OF THE GLADE SYSTEM</div>
+<div class="subtitle">SYSTEM DATABASE ACCESS: GRANTED</div>
+
+<div class="box">
+  <h2>PLAYER PROFILE</h2>
+  <div class="line"></div>
+  <p>ID: DEKU_PLAYER</p>
+  <p>STATUS: ACTIVE</p>
+  <p>RANK: ???</p>
+  <p>AFFILIATION: HERO</p>
+</div>
+
+<div class="box">
+  <h2>CORE ABILITIES</h2>
+  <p>[ONE FOR ALL] – unstable scaling</p>
+  <p>[BLACKWHIP] – restricted</p>
+  <p>[FLOAT] – aerial stabilization protocol</p>
+  <p>[DANGER SENSE] – threat detection subsystem</p>
+  <p>[???] – LOCKED</p>
+</div>
+
+<div class="box">
+  <h2>STATS</h2>
+  <p>STRENGTH: ███████░░</p>
+  <p>SPEED: ██████░░░░</p>
+  <p>INTELLIGENCE: ██████████</p>
+  <p>CONTROL: ████████░░</p>
+</div>
+
+<div class="box">
+  <h2>COMPATIBILITY MATRIX</h2>
+
+  <p class="compat" onclick="toggle('bakugo')">DYNAMIGHT: HIGH</p>
+  <div id="bakugo" class="details">
+    Forced synchronization due to system-linked combat calibration. Volatile resonance stabilizes under proximity conditions.
+  </div>
+
+  <br>
+
+  <p class="compat" onclick="toggle('shoto')">SHOTO: HIGH</p>
+  <div id="shoto" class="details">
+    Dual-output balance stabilizes system fluctuations. Elemental symmetry increases efficiency output.
+  </div>
+
+  <br>
+
+  <p class="compat" onclick="toggle('bakusquad')">BAKUSQUAD UNIT: MODERATE → HIGH</p>
+  <div id="bakusquad" class="details">
+    Group synergy improves response efficiency under stress conditions. Emotional cohesion enhances combat synchronization.
+  </div>
+
+</div>
+
+<div class="box">
+  <h2>SYSTEM NOTES</h2>
+  <p>> growth rate exceeds projections</p>
+  <p>> subject adapting too quickly</p>
+  <p>> threat level increasing</p>
+  <p class="warning">WARNING: OBSERVATION ONGOING</p>
+</div>
+
+<div class="box">
+  <h2>REDACTED FILE</h2>
+  <p class="redacted">████████████████████</p>
+  <p class="redacted">ACCESS DENIED</p>
+</div>
+
+<a href="#" class="button">[ RETURN ]</a>
+
+</div>
+
+<script>
+function toggle(id) {
+  const el = document.getElementById(id);
+  if (el.style.display === "block") {
+    el.style.display = "none";
+  } else {
+    el.style.display = "block";
+  }
+}
+</script>
+
+</body>
+</html>
